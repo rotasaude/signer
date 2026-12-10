@@ -2,3 +2,14 @@ target/
 /.claude/
 *.env
 .DS_Store
+
+# artefatos de agente/IA — não versionar
+.superpowers/
+.claude/
+.claude-artifacts/
+.cycle/
+.agents/
+.test-runs/
+.specstory/
+CLAUDE.md
+AGENTS.md
